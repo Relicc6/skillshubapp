@@ -120,6 +120,13 @@ alter table public.tasks             enable row level security;
 alter table public.meetings          enable row level security;
 alter table public.meeting_attendees enable row level security;
 
+-- Drop policies first so this file is safe to run more than once
+drop policy if exists "Team members can view all profiles"          on public.profiles;
+drop policy if exists "Users can update own profile"                on public.profiles;
+drop policy if exists "Team members have full access to tasks"      on public.tasks;
+drop policy if exists "Team members have full access to meetings"   on public.meetings;
+drop policy if exists "Team members have full access to meeting_attendees" on public.meeting_attendees;
+
 -- ── Profiles ────────────────────────────────────────────────────────────────
 
 -- Any logged-in user can read all profiles (needed to show team member names)
