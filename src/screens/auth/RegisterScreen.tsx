@@ -228,6 +228,8 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
     borderRadius: 20,
     padding: 24,
+    borderWidth: 1.5,
+    borderColor: '#64748B',
     shadowColor: '#000',
     shadowOffset: { width: 0, height: 8 },
     shadowOpacity: 0.15,
@@ -274,7 +276,7 @@ const styles = StyleSheet.create({
   input: {
     backgroundColor: '#F8FAFC',
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#94A3B8',
     borderRadius: 12,
     paddingHorizontal: 14,
     paddingVertical: 12,

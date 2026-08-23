@@ -439,7 +439,7 @@ const styles = StyleSheet.create({
   input: {
     backgroundColor: '#fff',
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#94A3B8',
     borderRadius: 12,
     paddingHorizontal: 14,
     paddingVertical: 12,
@@ -455,7 +455,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderRadius: 10,
     borderWidth: 1.5,
-    borderColor: '#E2E8F0',
+    borderColor: '#94A3B8',
     alignItems: 'center',
     backgroundColor: '#fff',
   },
@@ -470,7 +470,7 @@ const styles = StyleSheet.create({
   pickerButton: {
     backgroundColor: '#fff',
     borderWidth: 1,
-    borderColor: '#E2E8F0',
+    borderColor: '#94A3B8',
     borderRadius: 12,
     paddingHorizontal: 14,
     paddingVertical: 13,
